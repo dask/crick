@@ -1,0 +1,3 @@
+# NumPy 2.2 provides manylinux2014 wheels. Newer releases can require
+# a newer GCC than the one in the manylinux2014 build image.
+numpy<2.3
